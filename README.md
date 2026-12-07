@@ -1,2 +1,2 @@
 # AI-Resume-Screener
-AI-based resume screening and job description matching system
+AI-powered resume screening app using Python and Streamlit.
